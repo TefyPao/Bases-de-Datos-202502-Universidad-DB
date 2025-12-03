@@ -1,5 +1,5 @@
 # Integrantes
 
-Estefanny Ruíz González
-Luz Villarraga Puerto
-Miguel Alarcón Ojeda
+Estefanny Ruíz González</br>
+Luz Villarraga Puerto</br>
+Miguel Alarcón Ojeda</br>
